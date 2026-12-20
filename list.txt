@@ -52,7 +52,3 @@
 ! Achtung: JW Player – kann Videos auf Nachrichten-/Streaming-Seiten kaputt machen.
 ! Wenn Videos nicht mehr laden: diese Zeile mit "!" auskommentieren.
 ||ssl.p.jwpcdn.com^
-!
-! --- Per Erweiterung hinzugefügt ---
-! 2026-12-19 von twitch.tv
-||m.media-amazon.com^
